@@ -31,12 +31,28 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    "django.contrib.admin",
-    "django.contrib.auth",
-    "django.contrib.contenttypes",
-    "django.contrib.sessions",
-    "django.contrib.messages",
-    "django.contrib.staticfiles",
+    # Django built-in apps
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+
+    # Third-party apps
+    'rest_framework',
+
+    # Kismat Agarbatti business apps
+    'core',
+    'accounts',
+    'products',
+    'inventory',
+    'suppliers',
+    'purchases',
+    'manufacturing',
+    'sales',
+    'finance',
+    'reports',
 ]
 
 MIDDLEWARE = [
