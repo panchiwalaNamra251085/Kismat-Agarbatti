@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kismat Agarbatti Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 30px;
+        }
+
+        h1 { color: #222; }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .card h3 { color: #555; }
+
+        .number {
+            font-size: 28px;
+            font-weight: bold;
+            color: #5b45c6;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Kismat Agarbatti</h1>
+    <p>Business Management Dashboard</p>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Products</h3>
+            <div class="number">{{ total_products }}</div>
+        </div>
+
+        <div class="card">
+            <h3>Total Customers</h3>
+            <div class="number">{{ total_customers }}</div>
+        </div>
+
+        <div class="card">
+            <h3>Total Sales Orders</h3>
+            <div class="number">{{ total_orders }}</div>
+        </div>
+
+        <div class="card">
+            <h3>Total Expenses</h3>
+            <div class="number">₹{{ total_expenses }}</div>
+        </div>
+
+        <div class="card">
+            <h3>Production Batches</h3>
+            <div class="number">{{ total_production_batches }}</div>
+        </div>
+    </div>
+</body>
+</html>
